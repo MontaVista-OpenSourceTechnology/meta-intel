@@ -8,7 +8,7 @@ The libraries are self-contained: they do not link libopenvino and export only \
 the vcl*/CreateNPUCompiler API, so they do not interfere with the OpenVINO \
 runtime from meta-openvino."
 HOMEPAGE = "https://github.com/openvinotoolkit/npu_compiler"
-LICENSE = "Apache-2.0 & Apache-2.0-with-LLVM-exception"
+LICENSE = "Apache-2.0 AND Apache-2.0 WITH LLVM-exception"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=cd138861074d78d2246b6b201dae268d"
 
 # The compiler release must match the one pinned by the linux-npu-driver
